@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saarthi AI - Your Intelligent Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="background-animation">
+            <div class="particle particle-1"></div>
+            <div class="particle particle-2"></div>
+            <div class="particle particle-3"></div>
+            <div class="particle particle-4"></div>
+            <div class="particle particle-5"></div>
+        </div>
+        
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h1 class="header-title">Saarthi AI</h1>
+                </div>
+                <button id="theme-toggle" class="theme-toggle-button">
+                    <span class="theme-icon" id="theme-icon">
+                        <i class="fas fa-sun"></i>
+                    </span>
+                </button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div id="welcome-card" class="welcome-card">
+                <div class="welcome-icon">
+                    <i class="fas fa-comments"></i>
+                </div>
+                <h2>Welcome to Saarthi AI</h2>
+                <p>Your intelligent assistant ready to help with text queries and image analysis. How can I assist you today?</p>
+                <div class="features-grid">
+                    <div class="feature">
+                        <i class="fas fa-keyboard"></i>
+                        <span>Text Conversations</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-image"></i>
+                        <span>Image Analysis</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-bolt"></i>
+                        <span>Fast Responses</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="chat-container" class="chat-container">
+                <div class="chat-bubble-container ai-bubble">
+                    <div class="avatar ai-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="chat-bubble">
+                        <p>Hello! I'm Saarthi AI, your intelligent assistant. How can I help you today? You can ask me questions or send an image for analysis.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="prompt-area">
+                <div id="image-preview-container" class="image-preview-container">
+                    <img id="image-preview" alt="Image preview">
+                    <button id="remove-image" class="remove-image-button">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="prompt-input-container">
+                    <div class="input-wrapper">
+                        <input type="text" id="prompt" placeholder="Message Saarthi AI..." class="prompt-input">
+                        <div class="action-buttons">
+                            <input type="file" id="image-input" accept="image/*" class="hidden-file-input">
+                            <button id="image-button" class="icon-button" title="Upload image">
+                                <i class="fas fa-image"></i>
+                            </button>
+                            <button id="voice-button" class="icon-button" title="Voice input">
+                                <i class="fas fa-microphone"></i>
+                            </button>
+                            <button id="submit" class="icon-button submit-button" title="Send message">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-note">
+                    <p>Saarthi AI can make mistakes. Consider checking important information.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
